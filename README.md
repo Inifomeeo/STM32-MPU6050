@@ -48,7 +48,7 @@ Temp : 25.62°C
 ## Project Structure
 
 ```
-MySTM32Project/
+STM32-MPU6050/
 ├── Core/
 │   ├── Inc/
 │   │   └── mpu6050.h
